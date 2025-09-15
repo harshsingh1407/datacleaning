@@ -1,0 +1,7 @@
+student_id,name,age,email,course,feedback,score
+101,Somya,20,somya@gmail.com,Python,Great Course!!,85.0
+102,Rahul,21,unknown@example.com,Python,Too Long,90.0
+103,User,22,unknown@example.com,Python,,0.0
+104,Ananya,22,unknown@example.com,Data Science,Loved It,88.0
+105,Vijay,23,unknown@example.com,Ml,Good,92.0
+106,Meera,22,unknown@example.com,Python,,0.0
